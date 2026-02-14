@@ -1,0 +1,99 @@
+/* locations.css - simple styles (header + page + footer) */
+
+/* reset & base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background: #0f172a;
+  color: #f9fafb;
+  line-height: 1.45;
+}
+
+.container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+.page { min-height: 100vh; display: flex; flex-direction: column; }
+
+/* header */
+.site-header {
+  background: rgba(15,23,42,0.88);
+  border-bottom: 1px solid rgba(148,163,184,0.14);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  backdrop-filter: blur(6px);
+}
+.header-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0; }
+.logo-img { height:44px; cursor:pointer; }
+
+/* nav */
+.main-nav { display:flex; gap:18px; align-items:center; }
+.nav-link {
+  color:#e5e7eb; text-decoration:none; padding:6px 12px; border-radius:999px;
+  transition: background 150ms ease, transform 120ms ease;
+}
+.nav-link:hover { background: rgba(10,235,231,0.12); transform: translateY(-2px); }
+.nav-link.active { background: rgba(56,189,248,0.22); color:#fff; }
+
+/* header button */
+.header-cta {
+  padding:8px 16px; border-radius:999px; border:none; font-weight:600; cursor:pointer;
+  background: linear-gradient(135deg,#38bdf8,#22c55e); color:#0f172a;
+  box-shadow: 0 10px 25px rgba(56,189,248,0.25);
+}
+.header-cta:hover { transform: translateY(-1px) scale(1.02); }
+
+/* main */
+.main { flex:1; padding:36px 0 56px; display:flex; flex-direction:column; align-items:center; }
+
+/* hero */
+.locations-hero { text-align:center; margin-bottom:24px; max-width:900px; }
+.hero-badge { display:inline-block; font-size:11px; text-transform:uppercase; padding:6px 10px; border-radius:999px; border:1px solid rgba(148,163,184,0.2); background: rgba(15,23,42,0.6); color:#e5e7eb; }
+.hero-title { font-size:28px; margin-top:10px; font-weight:700; }
+.hero-sub { color:#9ca3af; margin-top:8px; }
+
+/* grid */
+.locations-grid {
+  width:100%;
+  max-width:1100px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 18px;
+}
+
+
+/* card */
+.location-card {
+  background: radial-gradient(circle at top, rgba(148,163,184,0.06), rgba(15,23,42,0.96));
+  border: 1px solid rgba(148,163,184,0.14);
+  border-radius: 14px;
+  padding: 14px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  box-shadow: 0 12px 30px rgba(2,6,23,0.6);
+}
+.location-title { font-size:16px; font-weight:700; color:#e5e7eb; }
+.location-address { color:#cbd5f5; font-size:13px; }
+.location-meta { font-size:13px; color:#9ca3af; display:flex; gap:8px; flex-wrap:wrap; }
+.location-actions { margin-top:6px; display:flex; gap:8px; }
+
+/* view on map button */
+.btn-map {
+  padding:8px 12px; border-radius:999px; border:none; cursor:pointer;
+  background: linear-gradient(135deg,#22c55e,#22d3ee); color:#022c22; font-weight:600;
+  box-shadow: 0 8px 22px rgba(34,197,94,0.28);
+}
+.btn-phone {
+  padding:8px 12px; border-radius:999px; border:1px solid rgba(148,163,184,0.14);
+  background: rgba(15,23,42,0.75); color:#e5e7eb; cursor: pointer;
+}
+
+/* footer */
+.footer { text-align:center; padding:18px 0; font-size:13px; color:#9ca3af; border-top:1px solid rgba(148,163,184,0.12); margin-top:28px; }
+/* responsive fallback */
+@media (max-width: 1000px) {
+  .locations-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 640px) {
+  .locations-grid { grid-template-columns: 1fr; }
+}

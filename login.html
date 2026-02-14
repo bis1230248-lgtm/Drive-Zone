@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DriveZone — Log in</title>
+
+  <!-- page CSS (includes header/footer/global styles) -->
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="header-inner container">
+        <div class="logo-area">
+          <img src="images/logo.png" alt="DriveZone logo" class="logo-img" id="logoLink" />
+        </div>
+
+        <nav class="main-nav">
+           <a href="index.html" class="nav-link">Home</a>
+          <a href="fleet.html" class="nav-link">Fleet</a>
+          <a href="location.html" class="nav-link">Locations</a>
+          <a href="About.html" class="nav-link">About us</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="back" id="backHomeBtn">← Home</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main container">
+
+      <section class="login-hero">
+        <h1 class="hero-title">Log in to DriveZone</h1>
+        <p class="hero-sub">Provide the details below to log in / create your local demo account.</p>
+      </section>
+
+      <section class="login-grid">
+        <div class="login-card">
+          <h2 class="card-title">Log in</h2>
+          <p class="card-sub">Enter email, username, phone number, and create a password.</p>
+
+          <form id="loginForm" novalidate>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="you@example.com" autocomplete="email" />
+            </div>
+
+            <div class="form-field">
+              <label for="username">Username</label>
+              <input id="username" type="text" placeholder="e.g. ahmed83" autocomplete="username" />
+            </div>
+
+            <div class="form-field">
+              <label for="phone">Phone number</label>
+              <input id="phone" type="tel" placeholder="e.g. +201234567890" />
+            </div>
+
+            <div class="form-field">
+              <label for="password">Create password</label>
+              <input id="password" type="password" placeholder="At least 6 characters" autocomplete="new-password" />
+            </div>
+
+            <label class="terms-check">
+              <input id="remember" type="checkbox" />
+              <span>Remember me (local demo)</span>
+            </label>
+
+            <button type="submit" class="confirm-btn" id="loginBtn">Log in</button>
+
+            <p id="loginMessage" class="form-message"></p>
+          </form>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        DriveZone © <span id="year"></span>· Drive smarter, safer, and more
+        comfortably.
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="css/login.css"></script>
+</body>
+</html>

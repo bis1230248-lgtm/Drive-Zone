@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DriveZone — Checkout</title>
+  <!-- checkout page styles -->
+  <link rel="stylesheet" href="css/checkout.css" />
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="logo-wrapper">
+        <img src="images/logo.png" alt="DriveZone logo" class="logo-img" />
+      </div>
+
+      <nav class="main-nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="fleet.html" class="nav-link">Fleet</a>
+          <a href="location.html" class="nav-link">Locations</a>
+          <a href="About.html" class="nav-link">About us</a>
+      </nav>
+
+      <!-- Back button -->
+      <button class="back" id="backToFleetBtn">← Back to Fleet</button>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main">
+      <section class="checkout-hero">
+        <p class="hero-badge">Booking summary · Confirm & request</p>
+        <h1 class="checkout-title">Checkout</h1>
+        <p class="checkout-subtitle">
+          Fill your details and confirm the booking. 
+        </p>
+      </section>
+
+      <section class="checkout-grid">
+
+        <!-- checkout form -->
+        <div class="checkout-form">
+          <h2 class="section-heading">Your details</h2>
+          <p class="form-description">
+            We will use these details to prepare your rental agreement.
+          </p>
+
+          <div class="form-field">
+            <label for="fullName">Full name</label>
+            <input id="fullName" type="text" placeholder="e.g. Ahmed Hassan">
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="e.g. ahmed@example.com">
+          </div>
+
+          <div class="dates-row">
+            <div class="form-field">
+              <label for="pickup">Pick-up date</label>
+              <input id="pickup" type="date">
+            </div>
+
+            <div class="form-field">
+              <label for="dropoff">Drop-off date</label>
+              <input id="dropoff" type="date">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="payment">Payment method</label>
+            <select id="payment">
+              <option value="">Select method</option>
+              <option>Credit / Debit Card</option>
+              <option>Cash on pick-up</option>
+            </select>
+          </div>
+
+          <label class="terms-check">
+            <input id="terms" type="checkbox">
+            <span>I agree to the rental terms and conditions.</span>
+          </label>
+
+          <button id="confirmBtn" class="confirm-btn">Confirm booking</button>
+
+          <p id="message" class="form-message"></p>
+        </div>
+
+        <!-- booking summary -->
+        <section class="booking-summary">
+          <img id="summaryImg" class="summary-car-img" src="car1.png" alt="Selected car">
+
+          <div class="summary-item">
+            <span>Car</span>
+            <strong id="summaryName">—</strong>
+          </div>
+
+          <div class="summary-item">
+            <span>Category</span>
+            <strong id="summaryCategory">—</strong>
+          </div>
+
+          <div class="summary-item">
+            <span>Seats</span>
+            <strong id="summarySeats">—</strong>
+          </div>
+
+          <div class="summary-item">
+            <span>Transmission</span>
+            <strong id="summaryTrans">—</strong>
+          </div>
+
+          <div class="summary-item">
+            <span>Luggage</span>
+            <strong id="summaryLuggage">—</strong>
+          </div>
+
+          <div class="summary-item">
+            <span>Price</span>
+            <strong id="summaryPrice">—</strong>
+          </div>
+
+          <p class="summary-note">
+            Selected car is saved from Fleet. Press “Rent now” on Fleet to change selection.
+          </p>
+        </section>
+
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      DriveZone © <span id="year"></span> · Drive smarter, safer, and more comfortably.
+    </footer>
+  </div>
+
+  <script src="java/checkout.js"></script>
+</body>
+</html>
